@@ -2586,19 +2586,19 @@ auxaero {
     } 
   } 
   hardpoints {
-    num_pod_hardpoints: 2
+    num_pod_hardpoints: 0
     hardpoint_grp: "0"
+    hardpoint_grp: "F-15-IAF-Wing-Int-LH"
+    hardpoint_grp: "F-15-IAF-Wing-Int-RH"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "generic-aim"
-    hardpoint_grp: "f15I-IAF-cft-left"
     hardpoint_grp: "nopylon-left"
-    hardpoint_grp: "f15e-center"
+    hardpoint_grp: "f15c-center"
     hardpoint_grp: "nopylon-right"
-    hardpoint_grp: "f15I-IAF-cft-right"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "generic-aim"
-    hardpoint_grp: "f15-pod-left"
-    hardpoint_grp: "f15-pod-right"
+    hardpoint_grp: "F-15-IAF-Wing-Int-LH"
+    hardpoint_grp: "F-15-IAF-Wing-Int-RH"
     hardpoint_grp: "0"
     hardpoint_grp: "0"
     hardpoint_grp: "0"
