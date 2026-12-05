@@ -1955,7 +1955,7 @@ auxaero {
   aircraft {
     type_ac: F15CD
     cockpit_name: "F-15C"
-    cockpit_wings_parent: 1407
+    cockpit_wings_parent: 1564
     is_complex: true
     ir_signature: 2
     vis_signature: 2
@@ -2612,8 +2612,8 @@ auxaero {
   hardpoints {
     num_pod_hardpoints: 0
     hardpoint_grp: "0"
-    hardpoint_grp: "generic-aim"
-    hardpoint_grp: "generic-aim"
+    hardpoint_grp: "F-15-IAF-Wing-Int-LH"
+    hardpoint_grp: "F-15-IAF-Wing-Int-RH"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "nopylon-left"
@@ -2621,8 +2621,8 @@ auxaero {
     hardpoint_grp: "nopylon-right"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "generic-aim"
-    hardpoint_grp: "generic-aim"
-    hardpoint_grp: "generic-aim"
+    hardpoint_grp: "F-15-IAF-Wing-Int-LH"
+    hardpoint_grp: "F-15-IAF-Wing-Int-RH"
     hardpoint_grp: "0"
     hardpoint_grp: "0"
     hardpoint_grp: "0"
