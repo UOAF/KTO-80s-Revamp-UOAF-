@@ -19560,7 +19560,7 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>100</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-      <DynamicLights>
+        <DynamicLights>
         activation: LIGHT_DEFAULT_ON_WHEN_SWITCH_IS_ON
         light { type: LIGHT_FEATURE_SPOT radius_ft: 600 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -110 } direction { y: -2.5 z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
         light { type: LIGHT_FEATURE_SPOT radius_ft: 600 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -110 } direction { y: 2.5 z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
@@ -19595,7 +19595,7 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>100</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-      <DynamicLights>
+        <DynamicLights>
         activation: LIGHT_DEFAULT_ON_WHEN_SWITCH_IS_ON
         light { type: LIGHT_FEATURE_SPOT radius_ft: 600 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -110 } direction { y: -2.5 z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
       </DynamicLights>
@@ -21461,7 +21461,7 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>100</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-      <DynamicLights>
+        <DynamicLights>
         activation: LIGHT_DEFAULT_ON_WHEN_SWITCH_IS_ON
         light { type: LIGHT_FEATURE_SPOT radius_ft: 350 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -65 } direction { z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
       </DynamicLights>
@@ -21495,7 +21495,7 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>100</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-      <DynamicLights>
+        <DynamicLights>
         activation: LIGHT_DEFAULT_ON_WHEN_SWITCH_IS_ON
         light { type: LIGHT_FEATURE_SPOT radius_ft: 350 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -65 } direction { z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
       </DynamicLights>
@@ -23059,7 +23059,7 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>100</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-      <DynamicLights>
+        <DynamicLights>
         activation: LIGHT_DEFAULT_ON_WHEN_SWITCH_IS_ON
         light { type: LIGHT_FEATURE_SPOT radius_ft: 600 color { r: 6 g: 6 b: 5 } attenuation { z: 0.01 } position { z: -110 } direction { z: 1 } inner_cone_deg: 47 outer_cone_deg: 85 }
       </DynamicLights>
