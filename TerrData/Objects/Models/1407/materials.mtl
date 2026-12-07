@@ -1,0 +1,1084 @@
+{
+    "Materials": [
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main2",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo2.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha2",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo2.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main3",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo3.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha3",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo3.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main4",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo4.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha4",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo4.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main5",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo5.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha5",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo5.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Main6",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Albedo6.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_EMM2",
+            "ShaderParams": [
+                {
+                    "Constants": {
+                        "emissionIntensity": 2,
+						"emissionCallback": 0
+                    },
+                    "Layout": "PBR1",
+                    "Slot": 3,
+                    "Unit": [
+                        "PS"
+                    ]
+                }
+            ],
+            "Template": {
+                "File": "PBR",
+                "Material": "Pure-PBR-Emissive"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Emm.DDS",
+                    "Slot": 3
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Glass",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-Glass"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 1,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Details",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Details_ALB.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Details_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Details_NRM.dds",
+                    "Slot": 2
+                }
+            ]
+        },
+        {
+            "Flags": {
+                "Cull": "BACK",
+                "DepthBias": 0,
+                "ShadowCaster": 0,
+                "SlopeScaledDepthBias": 0
+            },
+            "Name": "F-15C_Alpha6",
+            "Samplers": [
+                {
+                    "Address": "WRAP",
+                    "Filter": "ANISOTROPIC",
+                    "MaxAnisotropy": 16,
+                    "Slot": 0,
+                    "Unit": "PS"
+                }
+            ],
+            "ShaderParams": [],
+            "Template": {
+                "File": "PBR",
+                "Material": "PBR-DefaultAlpha"
+            },
+            "Textures": [
+                {
+                    "File": "898/F-15C_Glass_Albedo6.dds",
+                    "Slot": 0
+                },
+                {
+                    "File": "898/F-15C_Glass_ARMW.dds",
+                    "Slot": 1
+                },
+                {
+                    "File": "898/F-15C_Glass_Normal.dds",
+                    "Slot": 2
+                }
+            ]
+        }
+    ]
+}
