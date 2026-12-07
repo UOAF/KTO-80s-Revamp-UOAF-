@@ -28816,8 +28816,8 @@
         <MaxSpeed>830</MaxSpeed>
         <RadarIdx>29</RadarIdx>
         <NumberOfCrew>1</NumberOfCrew>
-        <RackFlags>126</RackFlags>
-        <VisibleFlags>126</VisibleFlags>
+        <RackFlags>30</RackFlags>
+        <VisibleFlags>30</VisibleFlags>
         <CallsignIdx>112</CallsignIdx>
         <CallsignSlots>14</CallsignSlots>
         <Hit_NoMove>35</Hit_NoMove>
@@ -28855,15 +28855,11 @@
         <WpnOrHpIdx_1>103</WpnOrHpIdx_1>
         <WpnOrHpIdx_2>166</WpnOrHpIdx_2>
         <WpnOrHpIdx_3>166</WpnOrHpIdx_3>
-        <WpnOrHpIdx_4>166</WpnOrHpIdx_4>
-        <WpnOrHpIdx_5>166</WpnOrHpIdx_5>
-        <WpnOrHpIdx_6>103</WpnOrHpIdx_6>
+        <WpnOrHpIdx_4>103</WpnOrHpIdx_4>
         <WpnCount_1>255</WpnCount_1>
         <WpnCount_2>255</WpnCount_2>
         <WpnCount_3>255</WpnCount_3>
         <WpnCount_4>255</WpnCount_4>
-        <WpnCount_5>255</WpnCount_5>
-        <WpnCount_6>255</WpnCount_6>
         <Dam_None>100</Dam_None>
         <Dam_Penetration>100</Dam_Penetration>
         <Dam_HighExplosive>100</Dam_HighExplosive>
