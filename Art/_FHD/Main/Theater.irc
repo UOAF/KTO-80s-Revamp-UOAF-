@@ -69,14 +69,14 @@
 [ADDTEXT] TXT_SC_3_CAMP_DIFF ""
 
 // -----Scenario 4-----
-[ADDTEXT] TXT_SCENARIO_4 "WIP"
-[ADDTEXT] TXT_SC_4_LINE_1 ""
-[ADDTEXT] TXT_SC_4_LINE_2 ""
-[ADDTEXT] TXT_SC_4_LINE_3 ""
-[ADDTEXT] TXT_SC_4_LINE_4 ""
-[ADDTEXT] TXT_SC_4_CAMP_END ""
-[ADDTEXT] TXT_SC_4_CAMP_STALE ""
-[ADDTEXT] TXT_SC_4_CAMP_DIFF ""
+[ADDTEXT] TXT_SCENARIO_4 "BEAR TRAP '95"
+[ADDTEXT] TXT_SC_4_LINE_1 "Summer 1995."
+[ADDTEXT] TXT_SC_4_LINE_2 "The collapse of the USSR has left Russia with considerable military infrastructure and strategic interests in the Russian Far East."
+[ADDTEXT] TXT_SC_4_LINE_3 "Yeltsin's government is politically weak, but elements of the Russian military and security establishment remain deeply opposed to abandoning North Korea."
+[ADDTEXT] TXT_SC_4_LINE_4 "Russia announces a joint DPRK military exercise along the eastern Korean coastline..."
+[ADDTEXT] TXT_SC_4_CAMP_END "30"
+[ADDTEXT] TXT_SC_4_CAMP_STALE "20"
+[ADDTEXT] TXT_SC_4_CAMP_DIFF "PG13"
 
 // -----Scenario 5-----
 [ADDTEXT] TXT_SCENARIO_5 ""
