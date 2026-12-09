@@ -3095,7 +3095,7 @@
     <VCD Num="41">
         <CtIdx>165</CtIdx>
         <HitPoints>64</HitPoints>
-        <Flags>1611401216</Flags>
+        <Flags>1074530304</Flags>
         <Name>Su-27</Name>
         <NCTR>SU27</NCTR>
         <RadarCs>1.330325</RadarCs>
@@ -8105,7 +8105,7 @@
     <VCD Num="107">
         <CtIdx>473</CtIdx>
         <HitPoints>60</HitPoints>
-        <Flags>1611466752</Flags>
+        <Flags>1074530304</Flags>
         <Name>F-16C-52 ROKAF</Name>
         <NCTR>F16</NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -11227,7 +11227,7 @@
     <VCD Num="149">
         <CtIdx>645</CtIdx>
         <HitPoints>62</HitPoints>
-        <Flags>1611466752</Flags>
+        <Flags>1074595840</Flags>
         <Name>MiG-29S</Name>
         <NCTR>MG29</NCTR>
         <RadarCs>1.201124</RadarCs>
@@ -19711,7 +19711,7 @@
     <VCD Num="267">
         <CtIdx>816</CtIdx>
         <HitPoints>64</HitPoints>
-        <Flags>1611466752</Flags>
+        <Flags>1074595840</Flags>
         <Name>F-15C Late</Name>
         <NCTR>F15</NCTR>
         <RadarCs>1.227007</RadarCs>
@@ -29427,15 +29427,15 @@
         <Det_Naval>16.0</Det_Naval>
         <Det_Rail>16.0</Det_Rail>
         <WpnOrHpIdx_0>492</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>669</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>670</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>671</WpnOrHpIdx_3>
+        <WpnOrHpIdx_1>350</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>351</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>352</WpnOrHpIdx_3>
         <WpnOrHpIdx_4>353</WpnOrHpIdx_4>
         <WpnOrHpIdx_5>275</WpnOrHpIdx_5>
         <WpnOrHpIdx_6>353</WpnOrHpIdx_6>
-        <WpnOrHpIdx_7>671</WpnOrHpIdx_7>
-        <WpnOrHpIdx_8>670</WpnOrHpIdx_8>
-        <WpnOrHpIdx_9>669</WpnOrHpIdx_9>
+        <WpnOrHpIdx_7>352</WpnOrHpIdx_7>
+        <WpnOrHpIdx_8>351</WpnOrHpIdx_8>
+        <WpnOrHpIdx_9>350</WpnOrHpIdx_9>
         <WpnOrHpIdx_10>82</WpnOrHpIdx_10>
         <WpnOrHpIdx_11>83</WpnOrHpIdx_11>
         <WpnCount_0>51</WpnCount_0>
@@ -30261,7 +30261,7 @@
     <VCD Num="394">
         <CtIdx>2464</CtIdx>
         <HitPoints>60</HitPoints>
-        <Flags>1611401216</Flags>
+        <Flags>1074530304</Flags>
         <Name>F-16CM-52</Name>
         <NCTR>F16</NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -30313,17 +30313,17 @@
         <Det_Naval>16.0</Det_Naval>
         <Det_Rail>16.0</Det_Rail>
         <WpnOrHpIdx_0>492</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>350</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>351</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>352</WpnOrHpIdx_3>
+        <WpnOrHpIdx_1>669</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>670</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>671</WpnOrHpIdx_3>
         <WpnOrHpIdx_4>353</WpnOrHpIdx_4>
         <WpnOrHpIdx_5>275</WpnOrHpIdx_5>
         <WpnOrHpIdx_6>353</WpnOrHpIdx_6>
-        <WpnOrHpIdx_7>352</WpnOrHpIdx_7>
-        <WpnOrHpIdx_8>351</WpnOrHpIdx_8>
-        <WpnOrHpIdx_9>350</WpnOrHpIdx_9>
-        <WpnOrHpIdx_10>82</WpnOrHpIdx_10>
-        <WpnOrHpIdx_11>83</WpnOrHpIdx_11>
+        <WpnOrHpIdx_7>671</WpnOrHpIdx_7>
+        <WpnOrHpIdx_8>670</WpnOrHpIdx_8>
+        <WpnOrHpIdx_9>669</WpnOrHpIdx_9>
+        <WpnOrHpIdx_10>672</WpnOrHpIdx_10>
+        <WpnOrHpIdx_11>673</WpnOrHpIdx_11>
         <WpnCount_0>51</WpnCount_0>
         <WpnCount_1>255</WpnCount_1>
         <WpnCount_2>255</WpnCount_2>
@@ -30352,7 +30352,7 @@
     <VCD Num="395">
         <CtIdx>2465</CtIdx>
         <HitPoints>60</HitPoints>
-        <Flags>1611401216</Flags>
+        <Flags>1074530304</Flags>
         <Name>F-16DM-40</Name>
         <NCTR>F16</NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -30404,17 +30404,17 @@
         <Det_Naval>16.0</Det_Naval>
         <Det_Rail>16.0</Det_Rail>
         <WpnOrHpIdx_0>492</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>438</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>437</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>436</WpnOrHpIdx_3>
-        <WpnOrHpIdx_4>435</WpnOrHpIdx_4>
-        <WpnOrHpIdx_5>434</WpnOrHpIdx_5>
-        <WpnOrHpIdx_6>435</WpnOrHpIdx_6>
-        <WpnOrHpIdx_7>436</WpnOrHpIdx_7>
-        <WpnOrHpIdx_8>437</WpnOrHpIdx_8>
-        <WpnOrHpIdx_9>438</WpnOrHpIdx_9>
-        <WpnOrHpIdx_10>88</WpnOrHpIdx_10>
-        <WpnOrHpIdx_11>89</WpnOrHpIdx_11>
+        <WpnOrHpIdx_1>350</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>351</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>352</WpnOrHpIdx_3>
+        <WpnOrHpIdx_4>353</WpnOrHpIdx_4>
+        <WpnOrHpIdx_5>275</WpnOrHpIdx_5>
+        <WpnOrHpIdx_6>353</WpnOrHpIdx_6>
+        <WpnOrHpIdx_7>352</WpnOrHpIdx_7>
+        <WpnOrHpIdx_8>351</WpnOrHpIdx_8>
+        <WpnOrHpIdx_9>350</WpnOrHpIdx_9>
+        <WpnOrHpIdx_10>82</WpnOrHpIdx_10>
+        <WpnOrHpIdx_11>83</WpnOrHpIdx_11>
         <WpnCount_0>51</WpnCount_0>
         <WpnCount_1>255</WpnCount_1>
         <WpnCount_2>255</WpnCount_2>
@@ -30443,7 +30443,7 @@
     <VCD Num="396">
         <CtIdx>2466</CtIdx>
         <HitPoints>60</HitPoints>
-        <Flags>1611401216</Flags>
+        <Flags>1074530304</Flags>
         <Name>F-16DM-52</Name>
         <NCTR>F16</NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -30495,17 +30495,17 @@
         <Det_Naval>16.0</Det_Naval>
         <Det_Rail>16.0</Det_Rail>
         <WpnOrHpIdx_0>492</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>350</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>351</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>352</WpnOrHpIdx_3>
+        <WpnOrHpIdx_1>669</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>670</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>671</WpnOrHpIdx_3>
         <WpnOrHpIdx_4>353</WpnOrHpIdx_4>
         <WpnOrHpIdx_5>275</WpnOrHpIdx_5>
         <WpnOrHpIdx_6>353</WpnOrHpIdx_6>
-        <WpnOrHpIdx_7>352</WpnOrHpIdx_7>
-        <WpnOrHpIdx_8>351</WpnOrHpIdx_8>
-        <WpnOrHpIdx_9>350</WpnOrHpIdx_9>
-        <WpnOrHpIdx_10>82</WpnOrHpIdx_10>
-        <WpnOrHpIdx_11>83</WpnOrHpIdx_11>
+        <WpnOrHpIdx_7>671</WpnOrHpIdx_7>
+        <WpnOrHpIdx_8>670</WpnOrHpIdx_8>
+        <WpnOrHpIdx_9>669</WpnOrHpIdx_9>
+        <WpnOrHpIdx_10>672</WpnOrHpIdx_10>
+        <WpnOrHpIdx_11>673</WpnOrHpIdx_11>
         <WpnCount_0>51</WpnCount_0>
         <WpnCount_1>255</WpnCount_1>
         <WpnCount_2>255</WpnCount_2>
@@ -30534,7 +30534,7 @@
     <VCD Num="397">
         <CtIdx>2467</CtIdx>
         <HitPoints>60</HitPoints>
-        <Flags>1611401216</Flags>
+        <Flags>1074530304</Flags>
         <Name>F-16CM-50</Name>
         <NCTR>F16</NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -30586,17 +30586,17 @@
         <Det_Naval>16.0</Det_Naval>
         <Det_Rail>16.0</Det_Rail>
         <WpnOrHpIdx_0>492</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>350</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>351</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>352</WpnOrHpIdx_3>
+        <WpnOrHpIdx_1>669</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>670</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>671</WpnOrHpIdx_3>
         <WpnOrHpIdx_4>353</WpnOrHpIdx_4>
         <WpnOrHpIdx_5>275</WpnOrHpIdx_5>
         <WpnOrHpIdx_6>353</WpnOrHpIdx_6>
-        <WpnOrHpIdx_7>352</WpnOrHpIdx_7>
-        <WpnOrHpIdx_8>351</WpnOrHpIdx_8>
-        <WpnOrHpIdx_9>350</WpnOrHpIdx_9>
-        <WpnOrHpIdx_10>82</WpnOrHpIdx_10>
-        <WpnOrHpIdx_11>83</WpnOrHpIdx_11>
+        <WpnOrHpIdx_7>671</WpnOrHpIdx_7>
+        <WpnOrHpIdx_8>670</WpnOrHpIdx_8>
+        <WpnOrHpIdx_9>669</WpnOrHpIdx_9>
+        <WpnOrHpIdx_10>672</WpnOrHpIdx_10>
+        <WpnOrHpIdx_11>673</WpnOrHpIdx_11>
         <WpnCount_0>51</WpnCount_0>
         <WpnCount_1>255</WpnCount_1>
         <WpnCount_2>255</WpnCount_2>
