@@ -1386,29 +1386,20 @@
         <InfiniteGun>0</InfiniteGun>
     </SSD>
     <SSD Num="55">
-        <WpnStores_85>80</WpnStores_85>
-        <WpnStores_93>80</WpnStores_93>
-        <WpnStores_148>120</WpnStores_148>
-        <WpnStores_149>80</WpnStores_149>
-        <WpnStores_152>80</WpnStores_152>
-        <WpnStores_157>160</WpnStores_157>
-        <WpnStores_158>50</WpnStores_158>
-        <WpnStores_159>200</WpnStores_159>
-        <WpnStores_174>255</WpnStores_174>
-        <WpnStores_179>40</WpnStores_179>
-        <WpnStores_180>40</WpnStores_180>
-        <WpnStores_182>40</WpnStores_182>
-        <WpnStores_252>80</WpnStores_252>
+        <WpnStores_85>250</WpnStores_85>
+        <WpnStores_93>250</WpnStores_93>
+        <WpnStores_148>180</WpnStores_148>
+        <WpnStores_149>180</WpnStores_149>
+        <WpnStores_152>250</WpnStores_152>
+        <WpnStores_158>250</WpnStores_158>
+        <WpnStores_174>250</WpnStores_174>
+        <WpnStores_179>250</WpnStores_179>
+        <WpnStores_180>250</WpnStores_180>
         <WpnStores_286>100</WpnStores_286>
         <WpnStores_287>100</WpnStores_287>
-        <WpnStores_288>120</WpnStores_288>
+        <WpnStores_288>250</WpnStores_288>
         <WpnStores_292>100</WpnStores_292>
         <WpnStores_293>100</WpnStores_293>
-        <WpnStores_296>60</WpnStores_296>
-        <WpnStores_298>60</WpnStores_298>
-        <WpnStores_300>100</WpnStores_300>
-        <WpnStores_304>120</WpnStores_304>
-        <WpnStores_307>120</WpnStores_307>
         <WpnStores_329>30</WpnStores_329>
         <WpnStores_346>200</WpnStores_346>
         <WpnStores_355>250</WpnStores_355>
@@ -1662,45 +1653,34 @@
         <WpnStores_85>80</WpnStores_85>
         <WpnStores_93>80</WpnStores_93>
         <WpnStores_103>80</WpnStores_103>
-        <WpnStores_140>80</WpnStores_140>
         <WpnStores_147>120</WpnStores_147>
         <WpnStores_148>120</WpnStores_148>
-        <WpnStores_149>80</WpnStores_149>
-        <WpnStores_157>160</WpnStores_157>
-        <WpnStores_158>100</WpnStores_158>
-        <WpnStores_159>200</WpnStores_159>
-        <WpnStores_174>100</WpnStores_174>
-        <WpnStores_176>230</WpnStores_176>
-        <WpnStores_179>40</WpnStores_179>
-        <WpnStores_180>40</WpnStores_180>
-        <WpnStores_182>40</WpnStores_182>
-        <WpnStores_189>80</WpnStores_189>
-        <WpnStores_191>40</WpnStores_191>
+        <WpnStores_149>120</WpnStores_149>
+        <WpnStores_152>180</WpnStores_152>
+        <WpnStores_157>250</WpnStores_157>
+        <WpnStores_158>250</WpnStores_158>
+        <WpnStores_174>250</WpnStores_174>
+        <WpnStores_180>250</WpnStores_180>
+        <WpnStores_188>250</WpnStores_188>
+        <WpnStores_189>250</WpnStores_189>
+        <WpnStores_191>250</WpnStores_191>
         <WpnStores_197>40</WpnStores_197>
         <WpnStores_239>200</WpnStores_239>
-        <WpnStores_250>120</WpnStores_250>
-        <WpnStores_251>120</WpnStores_251>
-        <WpnStores_252>120</WpnStores_252>
         <WpnStores_256>200</WpnStores_256>
         <WpnStores_258>200</WpnStores_258>
         <WpnStores_260>200</WpnStores_260>
-        <WpnStores_262>120</WpnStores_262>
+        <WpnStores_261>180</WpnStores_261>
+        <WpnStores_262>180</WpnStores_262>
         <WpnStores_264>80</WpnStores_264>
-        <WpnStores_265>80</WpnStores_265>
+        <WpnStores_265>180</WpnStores_265>
         <WpnStores_286>100</WpnStores_286>
         <WpnStores_287>100</WpnStores_287>
-        <WpnStores_288>120</WpnStores_288>
+        <WpnStores_288>250</WpnStores_288>
         <WpnStores_292>100</WpnStores_292>
         <WpnStores_293>100</WpnStores_293>
         <WpnStores_294>60</WpnStores_294>
-        <WpnStores_296>60</WpnStores_296>
-        <WpnStores_298>60</WpnStores_298>
-        <WpnStores_304>120</WpnStores_304>
-        <WpnStores_305>120</WpnStores_305>
-        <WpnStores_307>120</WpnStores_307>
-        <WpnStores_322>100</WpnStores_322>
-        <WpnStores_326>50</WpnStores_326>
-        <WpnStores_327>20</WpnStores_327>
+        <WpnStores_322>180</WpnStores_322>
+        <WpnStores_323>180</WpnStores_323>
         <WpnStores_329>40</WpnStores_329>
         <WpnStores_346>200</WpnStores_346>
         <WpnStores_355>250</WpnStores_355>
@@ -1708,7 +1688,9 @@
         <WpnStores_358>250</WpnStores_358>
         <WpnStores_362>160</WpnStores_362>
         <WpnStores_363>160</WpnStores_363>
-        <WpnStores_718>80</WpnStores_718>
+        <WpnStores_907>180</WpnStores_907>
+        <WpnStores_908>180</WpnStores_908>
+        <WpnStores_909>180</WpnStores_909>
         <InfiniteAG>0</InfiniteAG>
         <InfiniteAA>0</InfiniteAA>
         <InfiniteGun>0</InfiniteGun>
@@ -2735,7 +2717,7 @@
         <WpnStores_148>250</WpnStores_148>
         <WpnStores_149>100</WpnStores_149>
         <WpnStores_167>250</WpnStores_167>
-        <WpnStores_174>100</WpnStores_174>
+        <WpnStores_174>250</WpnStores_174>
         <WpnStores_179>250</WpnStores_179>
         <WpnStores_180>250</WpnStores_180>
         <WpnStores_188>250</WpnStores_188>
@@ -2746,18 +2728,18 @@
         <WpnStores_260>200</WpnStores_260>
         <WpnStores_261>160</WpnStores_261>
         <WpnStores_262>120</WpnStores_262>
-        <WpnStores_264>80</WpnStores_264>
-        <WpnStores_265>80</WpnStores_265>
+        <WpnStores_264>200</WpnStores_264>
+        <WpnStores_265>200</WpnStores_265>
         <WpnStores_286>100</WpnStores_286>
         <WpnStores_287>100</WpnStores_287>
-        <WpnStores_288>120</WpnStores_288>
+        <WpnStores_288>250</WpnStores_288>
         <WpnStores_289>120</WpnStores_289>
         <WpnStores_292>100</WpnStores_292>
         <WpnStores_293>100</WpnStores_293>
         <WpnStores_322>160</WpnStores_322>
         <WpnStores_323>160</WpnStores_323>
         <WpnStores_329>40</WpnStores_329>
-        <WpnStores_346>200</WpnStores_346>
+        <WpnStores_346>250</WpnStores_346>
         <WpnStores_355>250</WpnStores_355>
         <WpnStores_357>250</WpnStores_357>
         <WpnStores_358>250</WpnStores_358>
@@ -2796,7 +2778,7 @@
         <WpnStores_265>120</WpnStores_265>
         <WpnStores_286>100</WpnStores_286>
         <WpnStores_287>100</WpnStores_287>
-        <WpnStores_288>120</WpnStores_288>
+        <WpnStores_288>250</WpnStores_288>
         <WpnStores_289>120</WpnStores_289>
         <WpnStores_292>100</WpnStores_292>
         <WpnStores_293>100</WpnStores_293>
